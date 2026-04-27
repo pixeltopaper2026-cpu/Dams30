@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Love ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 50px;
+    }
+
+    p {
+      font-size: 20px;
+      max-width: 600px;M
+      margin: 20px auto;
+    }
+
+    .heart {
+      font-size: 60px;
+      animation: heartbeat 1s infinite;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background-color: white;
+      color: #ff4b7d;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    #hiddenMessage {
+      display: none;
+      margin-top: 20px;
+      font-size: 22px;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Happy Birthday, My Love! 🎉</h1>
+    
+    <div class="heart">❤️</div>
+
+    <p>
+      Every moment with you is special. Here are some of our favorite memories together 💕
+    </p>
+
+    <!-- PHOTO GALLERY -->
+    <div class="gallery">
+      <img src="photo1.jpg" alt="Us 1">
+      <img src="photo2.jpg" alt="Us 2">
+      <img src="photo3.jpg" alt="Us 3">
+      <img src="photo4.jpg" alt="Us 4">
+      <img src="photo1.jpg" alt="Us 5">
+      <img src="photo2.jpg" alt="Us 6">
+      <img src="photo3.jpg" alt="Us 7">
+      <img src="photo4.jpg" alt="Us 8">
+      <img src="photo4.jpg" alt="Us 9">
+      <img src="photo4.jpg" alt="Us 10">
+      <img src="photo4.jpg" alt="Us 11">
+      <img src="photo4.jpg" alt="Us 12">
+      <img src="photo4.jpg" alt="Us 13">
+      <img src="photo4.jpg" alt="Us 14">
+      <img src="photo4.jpg" alt="Us 15">
+    </div>
+
+    <button onclick="showMessage()">Click for a Surprise 💌</button>
+
+    <p id="hiddenMessage">
+      You are my happiness, my safe place, and my greatest adventure.  
+      Happy Birthday, baby! I love you forever ❤️
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("hiddenMessage").style.display = "block";
+    }
+  </script>
+</body>
+</html>
